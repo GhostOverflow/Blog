@@ -25,6 +25,8 @@ layout:
     visible: true
   actions:
     visible: true
+  anchors:
+    visible: true
 ---
 
 # Part 1: Process Internals
@@ -33,7 +35,7 @@ layout:
 
 From the previous post you should have enough idea about how the whole Windows NT architecture is structured as a whole and why the Kernel mode and User mode separation is important for security.&#x20;
 
-{% embed url="https://app.gitbook.com/o/Sd6j35iIkLfdCVutCP7r/s/e444gbpRwiAWKfgl85Jz/~/edit/~/changes/25/windows/windows-internals#user-mode-and-kernel-mode" %}
+{% embed url="https://overflow-journal.gitbook.io/blog/windows/windows-internals/part-1-process-internals" %}
 
 In this post we will dive into the hierarchy and abuse of processes in Windows. There is a whole layer abstraction that a user doesn't see while normally using Windows and it is intentionally like that so user doesn't need to care about what is going under the hood. Process is a big topic so I will take it from the definition, explanation, components to usage of APIs and in the end we will discuss the offensive angle.
 

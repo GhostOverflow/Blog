@@ -6,18 +6,19 @@
 
 * [Windows Internals](windows/windows-internals/README.md)
   * [Part 1: Process Internals](windows/windows-internals/part-1-process-internals.md)
+  * [Part 2: Thread Internals](windows/windows-internals/part-2-thread-internals.md)
 
 ## Active Directory
 
 * [ADCS](active-directory/adcs/README.md)
   * [ESC8 on a Shared CA](active-directory/adcs/esc8-on-a-shared-ca.md)
 
-## Writeups
+## <i class="fa-marker">:marker:</i> Writeups
 
 * [Linux](writeups/linux/README.md)
   * [CobbleStone - HTB](writeups/linux/cobblestone-htb.md)
 
-## Cloud
+## <i class="fa-cloud">:cloud:</i> Cloud
 
 * [AWS](cloud/aws/README.md)
   * [Account ID Enumeration via S3](cloud/aws/account-id-enumeration-via-s3.md)
