@@ -2,6 +2,7 @@
 description: >-
   How a malicious AI agent used MathJax to slip past DOMPurify and steal an
   admin's API token.
+hidden: true
 cover: ../.gitbook/assets/From Chatbot to Account Takeover.png
 coverY: 10.551307847082494
 layout:
