@@ -7,7 +7,7 @@ layout:
   width: default
   cover:
     visible: true
-    size: hero
+    size: full
     mask: none
   title:
     visible: true
